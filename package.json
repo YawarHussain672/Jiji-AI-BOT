@@ -1,0 +1,19 @@
+{
+  "name": "jiji-backend",
+  "version": "1.0.0",
+  "description": "Learn with Jiji - AI Learning Companion Backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["ai", "learning", "supabase", "express"],
+  "author": "VeidaLabs",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}
